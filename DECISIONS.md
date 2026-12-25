@@ -24,3 +24,24 @@
 - Extras: payment, support
 
 **Still open:** which label is main when a complaint has two unrelated problems.
+
+
+## 3. Which app to study
+
+**Options:** Bitwarden, or another app with public complaints.
+
+**Chose:** Bitwarden, a password manager.
+
+**Why:** it has public GitHub issues and App Store reviews, and clear areas to label such as autofill, sync and login.
+
+**Downside I'm accepting:** results for one password manager may not carry over to other kinds of apps.
+
+## 4. Where the feedback comes from
+
+**Chose:** App Store reviews as the main source, GitHub issues second.
+
+**Why:** reviews are closer to everyday customer feedback. GitHub issues add long, technical bug reports, so I can check whether the labeller does worse on one style than the other.
+
+**Rules:** save the source and platform with every item. Do not commit raw reviews or usernames to this public repo.
+
+**Still to check:** the terms for using Apple's review feed.
